@@ -1,6 +1,6 @@
 {
 	"name": "vitest-plugin-module-federation",
-	"version": "0.1.0",
+	"version": "1.0.0",
 	"description": "Auto-mock Module Federation remote imports in Vitest — no more unresolvable 'remoteApp/Component' imports in unit tests.",
 	"keywords": [
 		"vitest",
