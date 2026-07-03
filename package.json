@@ -42,7 +42,7 @@
 	],
 	"sideEffects": false,
 	"engines": {
-		"node": ">=18"
+		"node": ">=20"
 	},
 	"scripts": {
 		"build": "tsdown",
@@ -50,7 +50,7 @@
 		"test:watch": "vitest",
 		"typecheck": "tsc --noEmit",
 		"check": "pnpm typecheck && pnpm test && pnpm build && publint && attw --pack .",
-		"release": "pnpm build && changeset publish"
+		"prepublishOnly": "pnpm typecheck && pnpm test && pnpm build"
 	},
 	"peerDependencies": {
 		"vite": ">=5"
@@ -62,7 +62,6 @@
 	},
 	"devDependencies": {
 		"@arethetypeswrong/cli": "^0.18.2",
-		"@changesets/cli": "^2.29.5",
 		"@testing-library/react": "^16.3.0",
 		"@types/node": "^24.0.0",
 		"@types/react": "^19.1.8",

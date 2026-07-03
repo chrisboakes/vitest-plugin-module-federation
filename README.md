@@ -52,7 +52,7 @@ No `vi.mock` calls and no changes to your components.
 
 ## Requirements
 
-- Node.js >= 18
+- Node.js >= 20
 - Vitest 2, 3 or 4 (it's a plain Vite plugin, so any Vite-based runner works)
 
 ## Installation
